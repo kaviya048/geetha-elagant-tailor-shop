@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Outfit", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Redefining gold/yellow palette to sky blue palette */
+  --color-gold-50: #f0f9ff;
+  --color-gold-100: #e0f2fe;
+  --color-gold-200: #bae6fd;
+  --color-gold-300: #7dd3fc;
+  --color-gold-400: #38bdf8;
+  --color-gold-500: #0ea5e9;
+  --color-gold-600: #0284c7;
+  --color-gold-700: #0369a1;
+  --color-gold-800: #075985;
+  --color-gold-900: #0c4a6e;
+  --color-gold-950: #082f49;
+
+  /* Redefining royal palette to light baby pink palette */
+  --color-royal-950: #FFF0F5; /* Main light baby pink background */
+  --color-royal-900: #FFD1DC; /* Slightly darker pink card backgrounds */
+  --color-royal-800: #FFB7C5; /* Pink container outlines/details */
+  --color-royal-700: #FFA4B4;
+  --color-royal-600: #FF889E;
+  --color-royal-500: #FF6B8B;
+}
+
+/* Base custom overrides for baby pink background and black fonts */
+body {
+  color: #000000 !important;
+  background-color: #FFF0F5 !important;
+}
+
+/* Make sure all default light/white texts turn black for crisp contrast */
+.text-white, 
+.text-gray-100, 
+.text-gray-200, 
+.text-gray-300, 
+.text-gray-400, 
+.text-slate-100, 
+.text-slate-200, 
+.text-slate-300,
+.text-zinc-100,
+.text-zinc-200,
+.text-zinc-300,
+.text-zinc-400 {
+  color: #000000 !important;
+}
+
+/* Ensure common HTML tags default to dark/black text */
+span, p, label, li, h1, h2, h3, h4, h5, h6, select, option, td, th {
+  color: #000000 !important;
+}
+
+/* Keep sky blue colors displaying properly when using gold color utility text classes */
+.text-gold-50, 
+.text-gold-100, 
+.text-gold-200, 
+.text-gold-300, 
+.text-gold-400, 
+.text-gold-500, 
+.text-gold-600, 
+.text-gold-700, 
+.text-gold-800, 
+.text-gold-900 {
+  color: #0ea5e9 !important;
+}
+
+/* Specific text gold classes for exact shade mapping */
+.text-gold-300 { color: #0ea5e9 !important; }
+.text-gold-400 { color: #38bdf8 !important; }
+.text-gold-200 { color: #bae6fd !important; }
+.text-gold-500 { color: #0ea5e9 !important; }
+
+/* Invert input text backgrounds/colors to be highly readable */
+input, textarea {
+  background-color: #FFF0F5 !important;
+  color: #000000 !important;
+  border-color: #0ea5e9 !important;
+}
+
+/* Buttons with sky blue backgrounds should have rich solid black or dark text */
+button, .bg-gold-500, .bg-gold-600, .bg-gold-400, [class*="bg-gold-"], [class*="from-gold-"] {
+  color: #000000 !important;
+}
+button *, .bg-gold-500 *, .bg-gold-600 *, .bg-gold-400 *, [class*="bg-gold-"] *, [class*="from-gold-"] * {
+  color: #000000 !important;
+}
+
+/* Map direct hex backgrounds that are hardcoded in older component builds to baby pink */
+div[class*="bg-[#02140f]"], div[class*="bg-[#050e1d]"] {
+  background-color: #FFF0F5 !important;
+}
+div[class*="bg-[#05241b]"], div[class*="bg-[#0a1830]"] {
+  background-color: #FFD1DC !important;
+}
+section[class*="bg-[#02140f]"], section[class*="bg-[#050e1d]"] {
+  background-color: #FFF0F5 !important;
+}
+section[class*="bg-[#05241b]"], section[class*="bg-[#0a1830]"] {
+  background-color: #FFD1DC !important;
+}
+header[class*="bg-[#02140f]"], header[class*="bg-[#050e1d]"] {
+  background-color: #FFF0F5 !important;
+}
+
+/* Ensure invoice print keeps white background with black text */
+#printable-invoice, #printable-invoice * {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* Keep the QR code block and physical receipt layout legible */
+.bg-white, .bg-white * {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* Custom scrollbar matching baby pink and sky blue */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF0F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #0ea5e9;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
+/* Print Invoice Styles */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-invoice, #printable-invoice * {
+    visibility: visible;
+  }
+  #printable-invoice {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white !important;
+    color: black !important;
+  }
+}

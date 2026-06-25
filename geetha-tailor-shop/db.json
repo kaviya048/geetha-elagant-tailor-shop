@@ -1,0 +1,233 @@
+{
+  "bookings": [
+    {
+      "id": "B-1001",
+      "customerName": "Janani Velusamy",
+      "phone": "9876543210",
+      "email": "janani.v@gmail.com",
+      "category": "Aari Work Blouse",
+      "date": "2026-06-28",
+      "timeSlot": "11:00 AM - 12:30 PM",
+      "status": "Approved",
+      "measurements": {
+        "chest": "34",
+        "waist": "28",
+        "length": "14",
+        "shoulder": "14",
+        "sleeve": "10.5",
+        "neckFront": "7",
+        "neckBack": "9.5",
+        "customNote": "Keep deep pot back neck pattern with golden beads lining."
+      },
+      "stylePreferences": {
+        "neckStyle": "Deep Pot Neck",
+        "handStyle": "Elbow Length Sleeves",
+        "linings": true,
+        "aariWork": true,
+        "specialInstructions": "Use fine silk fabric supplied. Kundan stone embellishments needed."
+      },
+      "billAmount": 1500,
+      "createdAt": "2026-06-23T14:30:00.000Z"
+    },
+    {
+      "id": "B-1002",
+      "customerName": "Meenakshi Sundaram",
+      "phone": "9123456789",
+      "email": "meenakshi@yahoo.com",
+      "category": "Sudi",
+      "date": "2026-06-30",
+      "timeSlot": "03:00 PM - 04:30 PM",
+      "status": "Pending",
+      "measurements": {
+        "chest": "36",
+        "waist": "32",
+        "hip": "40",
+        "length": "42",
+        "shoulder": "15",
+        "sleeve": "16",
+        "neckFront": "6.5",
+        "neckBack": "6",
+        "customNote": "Churidar pant bottom, simple neck line."
+      },
+      "stylePreferences": {
+        "neckStyle": "U-Neck",
+        "handStyle": "3/4 Sleeves",
+        "linings": false,
+        "specialInstructions": "Elegant daily wear cotton churidar."
+      },
+      "billAmount": 500,
+      "createdAt": "2026-06-24T09:15:00.000Z"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "title": "Royal Anarkali Sudi Set",
+      "category": "Sudi",
+      "imageUrl": "/src/assets/images/sudi_churidar_1782364241529.jpg",
+      "price": 500,
+      "description": "Premium custom-stitched royal Anarkali Salwar suit with exquisite hand detailing on the neckline and comfortable churidar pants.",
+      "tags": [
+        "Anarkali",
+        "Churidar",
+        "Premium Fit",
+        "Embroidery"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Intricate Peacock Aari Work Blouse",
+      "category": "Aari Work Blouse",
+      "imageUrl": "/src/assets/images/aari_work_blouse_1782364259507.jpg",
+      "price": 1500,
+      "description": "Bridal masterpiece featuring rich peacock hand embroidery, gold zardozi work, and delicate bead tassels. Perfect for grand occasions.",
+      "tags": [
+        "Bridal",
+        "Aari Work",
+        "Handcrafted",
+        "Gold Zardozi"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Velvet Floral Embroidered Blouse",
+      "category": "Embroidered Blouse",
+      "imageUrl": "/src/assets/images/embroidered_blouse_1782364275988.jpg",
+      "price": 800,
+      "description": "Luxurious velvet blouse tailored with a modern sweetheart neck and detailed floral heavy embroidery on the sleeves.",
+      "tags": [
+        "Velvet",
+        "Floral Embroidery",
+        "Sweetheart Neck",
+        "Sleeve Design"
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "Neckline & Sleeve Catalog Showcase",
+      "category": "Neck/Hand Designs",
+      "imageUrl": "/src/assets/images/neck_hand_designs_1782364291119.jpg",
+      "price": 100,
+      "description": "Explore our signature designer neck cuts (boat neck, deep pot neck, high collar) and creative hand sleeve styling accents.",
+      "tags": [
+        "Neck Styles",
+        "Sleeve Patterns",
+        "Designer Accents",
+        "Inspiration"
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "Premium Lining Cotton Saree Blouse",
+      "category": "Lining Blouse",
+      "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=800",
+      "price": 250,
+      "description": "Perfect everyday saree blouse tailored with rich high-grade cotton lining, seamless princess cut padding, and elegant piping finish.",
+      "tags": [
+        "Cotton Lining",
+        "Princess Cut",
+        "Perfect Fitting",
+        "Seamless"
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "Classic Cotton Sudi (Churidar) Set",
+      "category": "Sudi",
+      "imageUrl": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=800",
+      "price": 500,
+      "description": "Elegant daily wear cotton churidar suit stitched with fine finishing, elegant front neck button trim, and comfortable matching pants.",
+      "tags": [
+        "Daily Wear",
+        "Pure Cotton",
+        "Simple Fitting",
+        "Comfortable"
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "School Blazer & Uniform Skirt Set",
+      "category": "School Uniform",
+      "imageUrl": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&q=80&w=800",
+      "price": 600,
+      "description": "Durable school uniform set comprising a neat pleated check skirt, double-stitched shirt, and well-tailored navy blazer.",
+      "tags": [
+        "School Uniform",
+        "Pleated Skirt",
+        "Heavy Stitching",
+        "Durable Fabric"
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "Royal Double-Breasted Velvet Coat",
+      "category": "Coat",
+      "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&q=80&w=800",
+      "price": 1200,
+      "description": "Magnificent tailored royal winter coat for ladies with padded shoulders, golden ornamental button accents, and tailored lining.",
+      "tags": [
+        "Ladies Coat",
+        "Velvet Jacket",
+        "Padded Shoulders",
+        "Warm & Elegant"
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "Elegance Flowing Umbrella Skirt",
+      "category": "Skirt",
+      "imageUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&q=80&w=800",
+      "price": 400,
+      "description": "Flaring long umbrella style skirt with elegant waist ties, hidden side zippers, and beautifully heavy stitched hem outline.",
+      "tags": [
+        "Long Skirt",
+        "Umbrella Flare",
+        "Custom Waistline",
+        "Heavy Hemming"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "customerName": "Karthika Ramasamy",
+      "rating": 5,
+      "comment": "Elegance Stitches is absolutely top-notch! The peacock Aari work on my wedding blouse was incredibly detailed and royal. Got endless compliments on my big day in Karur! Thank you Geetha!",
+      "serviceReceived": "Aari Work Blouse",
+      "location": "Karur",
+      "date": "2026-06-12",
+      "verified": true
+    },
+    {
+      "id": "r2",
+      "customerName": "Priya Dharshini",
+      "rating": 5,
+      "comment": "The Sudi stitching here is perfect. The fit is highly accurate and snug. I ordered a lining blouse and 2 sets of Churidars, both were finished perfectly and on time. Highly recommend Geetha's work!",
+      "serviceReceived": "Sudi (Churidar)",
+      "location": "Koyampalli, Karur",
+      "date": "2026-06-20",
+      "verified": true
+    },
+    {
+      "id": "r3",
+      "customerName": "Ananya Krishnan",
+      "rating": 5,
+      "comment": "Excellent custom school uniforms and velvet coats. Stitched uniforms for both my daughters. The stitching quality is strong and will easily survive school playground days! Very reasonable prices.",
+      "serviceReceived": "School Uniform",
+      "location": "Tamil Nadu",
+      "date": "2026-06-18",
+      "verified": true
+    },
+    {
+      "id": "r4",
+      "customerName": "Deepika S",
+      "rating": 4,
+      "comment": "Excellent range of designer necklines and sleeve options. The sweetheart neck embroidery blouse fits like a glove. Geetha listens to specifications patiently and gives great suggestions.",
+      "serviceReceived": "Embroidered Blouse",
+      "location": "Karur",
+      "date": "2026-06-22",
+      "verified": true
+    }
+  ],
+  "emails": []
+}

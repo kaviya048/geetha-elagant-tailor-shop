@@ -1,0 +1,6 @@
+{
+  "name": "Geetha Tailor Shop",
+  "description": "Bespoke premium Geetha Tailor Shop with custom booking system, elegant design gallery, royal bill generator, and UPI payment integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
